@@ -1,0 +1,19 @@
+	HFD68wk_176TuA-HFD68wk_176NT	HFD68wk_178TuC-HFD68wk_178NT	HFD68wk_172TuA-HFD68wk_172NT	HFD68wk_172TuB-HFD68wk_172NT	HFD68wk_178TuD-HFD68wk_178NT	STZNCD68wk_197TuA-STZNCD68wk_197NT	STZNCD68wk_191TuA-STZNCD68wk_191NT	STZNCD68wk_196TuA-STZNCD68wk_196NT	STZNCD68wk_196TuB-STZNCD68wk_196NT	STZNCD68wk_197TuB-STZNCD68wk_197NT	mSTAM_11T-mSTAM_11N	mSTAM_18T-mSTAM_1821N	mSTAM_21T-mSTAM_1821N	mSTAM_04T-mSTAM_0304N	mSTAM_02T-mSTAM_02N	mSTAM_01T-mSTAM_01N	mSTAM_03T-mSTAM_0304N	mSTAM_05T-mSTAM_05N	mSTAM_06T-mSTAM_06N	Sox9_STZHFD20+36wk_3407TuE-Sox9_STZHFD20+36wk_3407S	Sox9_STZHFD20+36wk_3407TuF-Sox9_STZHFD20+36wk_3407S	Sox9_STZHFD20+36wk_3407TuB-Sox9_STZHFD20+36wk_3407S	Sox9_STZHFD20+36wk_3403TuA-Sox9_STZHFD20+36wk_3403S
+Ctnnb1						WNT_B-catenin					WNT_B-catenin	WNT_B-catenin	WNT_B-catenin										
+Fbxw7														WNT_B-catenin									
+Trp53															p53								
+Hras	RAS/PI3K	RAS/PI3K																					
+Pten							RAS/PI3K																
+Ncor2													Chromatin_modifier										
+Ncor1														Chromatin_modifier									
+Kmt2d																		Chromatin_modifier					
+Kmt2c																			Chromatin_modifier				
+Setd2										Chromatin_modifier													
+Chek2							DNA_repair																
+Fanca							DNA_repair																
+Rad51b									DNA_repair														
+Nf2																						Others	
+Plcg																							Others
+Ptpn6							Others																
+Ptprb							Others																
+Traf7							Others																
